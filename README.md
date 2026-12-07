@@ -1,5 +1,7 @@
 # State of Website Tracking 2027: data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911192.svg)](https://doi.org/10.5281/zenodo.24911192)
+
 The aggregated data behind [State of Website Tracking 2027](https://noxtag.com/state-of-website-tracking/), noxtag's study of GA4, Google Tag Manager, Consent Mode, consent tools and server-side tagging on 1,000 of the web's most-visited sites.
 
 ## Key findings
@@ -24,7 +26,7 @@ The detection rules, SQL and limitations are in the [study's methodology](https:
 
 ## Cite
 
-> noxtag (2026). State of Website Tracking 2027: GA4, Google Tag Manager and consent on 1,000 top websites. Data: HTTP Archive, November 2026 crawl. https://noxtag.com/state-of-website-tracking/
+> noxtag (2026). State of Website Tracking 2027: GA4, Google Tag Manager and consent on 1,000 top websites. Data: HTTP Archive, November 2026 crawl. https://noxtag.com/state-of-website-tracking/ Dataset DOI: https://doi.org/10.5281/zenodo.24911192
 
 ## License
 

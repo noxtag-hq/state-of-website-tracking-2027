@@ -1,0 +1,45 @@
+# noxtag, State of Website Tracking 2027 (CC BY 4.0) - https://noxtag.com/state-of-website-tracking/
+# HTTP Archive 2026-11-01 desktop crawl, home pages; 1,000 random sites from CrUX top 10,000 (108 / 383 / 509 by bucket)
+metric,all_n,all_d,top1k_n,top1k_d,r1k_5k_n,r1k_5k_d,r5k_10k_n,r5k_10k_d,notes
+GA4 present (hit or gtag/js?id=G-),590,1000,63,108,221,383,306,509,
+GA4 /g/collect hit observed,578,1000,61,108,220,383,297,509,
+Universal Analytics code loaded (analytics.js or gtag UA-),116,1000,12,108,53,383,51,509,
+Universal Analytics hit sent (v=1 tid=UA-),67,1000,5,108,32,383,30,509,
+GA4 sites also loading Universal Analytics,107,590,10,63,47,221,50,306,
+GA4 sites with 1 measurement ID,452,590,54,63,160,221,238,306,
+GA4 sites with 2 measurement IDs,98,590,6,63,49,221,43,306,
+GA4 sites with 3+ measurement IDs,40,590,3,63,12,221,25,306,
+Sites loading a GTM container,380,1000,37,108,146,383,197,509,request-based; Wappalyzer reports 528 incl. gtag-only
+GTM sites with 2+ containers,69,380,5,37,30,146,34,197,
+GA4-hit sites with Consent Mode configured (gcd non-l),162,578,19,61,56,220,87,297,gcd decoding per public community docs
+GA4-hit sites with gcs on any hit,211,578,27,61,77,220,107,297,
+GA4-hit sites with no gcs on any hit,367,578,34,61,143,220,190,297,
+Server-side signal (GA4 hit or loader on non-Google host),63,1000,4,108,27,383,32,509,includes one false positive (gstatic.com loader); corrected total 62
+Server-side signal among GA4 sites,63,590,4,63,27,221,32,306,corrected total 62
+Any cookie consent tool (Wappalyzer),311,1000,29,108,122,383,160,509,
+Google CMP (Funding Choices),129,1000,16,108,52,383,61,509,
+GA4 sites with no consent tool detected,373,590,42,63,141,221,190,306,
+Meta Pixel present,197,1000,14,108,78,383,105,509,
+Meta Pixel sites with a consent tool,86,197,9,14,29,78,48,105,
+
+first_hit_gcs,sites,share_of_578
+(none),386,66.8%
+G111,78,13.5%
+G100,65,11.2%
+G1--,38,6.6%
+G101,10,1.7%
+G10-,1,0.2%
+
+consent_tool,sites_of_1000
+Funding Choices (Google CMP),129
+OneTrust,97
+Didomi,42
+Cookiebot,10
+iubenda,8
+TrustArc,7
+Usercentrics,6
+Osano,6
+Conversant Consent Tool,6
+CookieYes,4
+Transcend,4
+Cookie Script,4

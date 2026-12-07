@@ -1,0 +1,9 @@
+{
+  "title": "State of Website Tracking 2027: GA4, GTM and consent on 1,000 top websites (aggregated data)",
+  "upload_type": "dataset",
+  "description": "Aggregated data behind State of Website Tracking 2027 by noxtag: GA4, Google Tag Manager, Consent Mode, consent tools and server-side tagging detected on 1,000 home pages sampled at random from the Chrome UX Report top 10,000 in the HTTP Archive 1 November 2026 desktop crawl. Each metric has numerators and denominators overall and by rank bucket. Study and methodology: https://noxtag.com/state-of-website-tracking/",
+  "creators": [{"name": "noxtag"}],
+  "license": "cc-by-4.0",
+  "keywords": ["web analytics", "Google Analytics 4", "Google Tag Manager", "Consent Mode", "HTTP Archive", "privacy"],
+  "related_identifiers": [{"identifier": "https://noxtag.com/state-of-website-tracking/", "relation": "isSupplementTo", "resource_type": "publication"}]
+}
